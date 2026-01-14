@@ -102,7 +102,7 @@ There are mainly 3 wallets separately and these wallets are expected to be insta
 ### 3.Sign wallet as cold wallet (Auth wallet)
 
 - The internal authorization operators would use this wallet to sign on unsigned transaction for multisig addresses.
-- Each of operators would be given own authorization account and Sing wallet apps.
+- Each of operators would be given own authorization account and Sign wallet apps.
 - This wallet is expected to work offline.
 - Major functionalities are
   - generating seed for accounts for own auth account
